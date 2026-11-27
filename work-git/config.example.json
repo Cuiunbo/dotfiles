@@ -1,0 +1,16 @@
+{
+  "identity": {
+    "name": "Work Name",
+    "email": "developer@example.invalid"
+  },
+  "providers": {
+    "github": {
+      "host": "github.com",
+      "https_prefixes": ["example-org/"]
+    },
+    "gitlab": {
+      "host": "gitlab.example.invalid",
+      "https_prefixes": ["example-team/"]
+    }
+  }
+}

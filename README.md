@@ -10,6 +10,9 @@ machine-specific configuration, is located in [dotfiles-local][dotfiles-local].
 
 Dotfiles uses [Dotbot][dotbot] for installation.
 
+For a development machine that only needs Git access to work repositories, use
+the [work-only Git profile](work-git/README.md). It runs separately from Dotbot.
+
 Making Local Customizations
 ---------------------------
 
